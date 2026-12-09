@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:59:43.250Z",
+ "updated": "2026-12-09T05:20:31.411Z",
  "sources": {
   "google": 45,
   "bing": 0
@@ -8,6 +8,18 @@
  "fresh": 45,
  "items": {
   "altman": [
+   {
+    "t": "샘 올트먼: 미국, AI 기업의 암호학 연구 규제 추진 - IDNFinancials",
+    "l": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPdkpEdUlDQTZ3cVR1aHl1OFhZU1dzb0dkWEo4SFliMDRxVjFCVFZ2S0NJTTMya1VqQlZQZWlIWHlGaVltQW5zWEZic3FMWUNYRFJWcTNmTm40OE5JUnd4U2FXMm9mdzR2TU1NMmkyUWJVb1UtM3IwX3hsYkE4ZzRta2tPUTJicXJNN3JtNUxOZHphTmlfUXRZT0RNSzA3Ql9IZElnaDB4LUYyXzVjVThmMU1YcHVqc0hjdVJFT3ZYZ094OFBTd2xsamlDSGpKWGozajRqRUpsbGZlUHl6YUdRZFJXNTAtendYLXFzYzVCVy1nY2EwWGNzMDUzQmxOelVnemtROUtJeHl5UGpkclFQSnVEcmMtVy0tTEZ5UXMwVXNwQ0NWUmV2SkJBaVVYS0U5OUFnUElMa1JvZVRC?oc=5",
+    "d": "2026-12-08",
+    "src": "google"
+   },
+   {
+    "t": "올트먼 \"美정부가 AI 암호 연구 주도…공개 시점·검증 방식도 결정\" - 하이테크정보",
+    "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12NTNqMWc1dVRwdklHd2FOYkx3TXFza1lsVHVUSVRBeFlPZzNiRkY5alg3UWp5UFZqMV92Q3hnVnVOUlhnMWtHMVQtZU90MXMyQ3pwMVBtaGdJbVY3YkhXSWk2V3JLbGpp?oc=5",
+    "d": "2026-12-07",
+    "src": "google"
+   },
    {
     "t": "오픈AI CEO 샘 올트먼의 오픈AI, 커서 차단 철회… 스페이스X와 새 계약 - Martin Cid Magazine",
     "l": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWGh4emI5dk9tUVRkRjZwRXRUSHJoam9GRnJXbjdOWE1SZmlfZUpxX1RoaUY0X0daOUtYWS1sUmNLOUNIbXlrVHItSF9vU290WVlTZFB0d2VuRWpPZzkwV2tHOUcxcHlPNm4tUDRLQkJ4aFFtbXZrcENINnY5N0hqNUJ4cUppdlZLWXBlXzl2V2l0WV9NeGJlWlYyYXYzTTNoeWVIc2RvZU9sRkJvV3NvRlRwT3g2N213dmRieWNWdTNRbi1VOTJRVzdiZ0NqNlNJNkI1ZlVlcDlEQ1VONmE3Z0ttZmM3cGx1QmNYWEc5NEJldmhXUUNqUXZDdlZFVkU1OG5MdGVrSGhpbkpIWW5mN3NjcUVDWWZB?oc=5",
@@ -19,18 +31,6 @@
     "l": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX2VyTDRxd0RfeFpTdGc4Njcwd0ZsS2xIN216d0dWSUZ3SndMTXJNdWExMFE5Y3NOb2g1cHFWXzVWUkZlbFRIcmtYWE1JVE9VSDVVUkViWTFXMnExbWktZ1h5RE1Iamo0dG8tOFRKdzdlQnFTR21HRTR5cTByZ000UzNrUXZSSUFWV24xNjdCSTNtLWtEU2lz?oc=5",
     "d": "2026-12-07",
     "src": "google"
-   },
-   {
-    "t": "올트먼 \"美정부가 AI 암호 연구 주도…공개 시점·검증 방식도 결정\" - 하이테크정보",
-    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YaFdIT0V6R19sRnIxZDlwbGJyM1M4eXplVE5iVUpoUjFCOFVKbFppWDY1RElZV3lhR1k1aHFGSkxRSVdQdVZHVEZXSXV5REo4eERIRG00R3c0dnZNa2k0MVZvS19sTUVlTnc?oc=5",
-    "d": "2026-12-07",
-    "src": "google"
-   },
-   {
-    "t": "[김대호 인물] 샘 올트먼 OpenAI ... 챗GPT 아스트라 아버지 - 글로벌이코노믹",
-    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXVFZDMyWDZaVGZ4ZFBqXzgwMXlMVm5xNk81cU1oQlh5MXA1WXJPSEZyVmprNkZyajRuVk0tSnBTMU5RTHJ1X3hXcjRITXJQYW5vdGFzc1NadngzNHNPcXBCNGdfTTFFY2l1eGhnaF9pbFlRbjNNWlNYQnBsUnB2RlpzLXJneEJS?oc=5",
-    "d": "2026-09-25",
-    "src": "google"
    }
   ],
   "huang": [
@@ -41,29 +41,29 @@
     "src": "google"
    },
    {
-    "t": "젠슨 황 \"앨리스 황에 내가 먼저 접근… 2024년부터 베이징 등서 성적 관계 맺어\" - 조선일보",
-    "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkprY1pUeUNKREZaRmhvdzZYUGNkWkgxQ1dLamc2ZW5ZT1hzdHpQSG5JM3ZOSkFKQlZaMnVoeVdEUEVjRzJ2YlB2MlpOczBfa1FhODZmTE5KT0FPNUhQaUo1anpYb09oRVRCTkxXUzMtUlUtMmZVdDVqaVhsQUE0ZmhPQ1RFeEx0ZENibFl1VlBJT2FnUVJRQlZFcUotUQ?oc=5",
-    "d": "2026-12-05",
+    "t": "엔비디아 투자자, \"젠슨 황 왜 복귀시켰나?\" 이사회 제소 - SBS 뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RdXZJRW1VWGFzdXJ3dmdPRnE1OC1aWkxtUHhSbUctS0t5b1NRRUtGY29yaWw5Um9lRnU4Vm1NSUtCYkllcnNvYmdibDVLWkdzTzNYNHUyRFZDZEN0NVg4U1VkdFBBVGtIZkE?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    },
    {
-    "t": "엔비디아 법률고문 \"멜라녹스 인수 승인 위해 중국과 비공개 합의\" - 머니투데이",
-    "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0THBGQk1HeVdPUEp1aVQwQmtSbG4xZ0NmSXNEOW5wMHQ3OU1fSU1QVHJTa05hVWtXUGM5LWZWQVNnQWdjT0NOQmJFWDJfREdGNlFLTkNMQmZHMHNtY1JRLTRhcGVhcWJQ0gFuQVVfeXFMUDVTYzB6Nm80R3BMWDZKZ3BFTEd3SkZXVXhoWm9aenlNOUZLX3NFNDcwYUZmTWRaekZoU3hmMWtqbnpHcHpXQVlmc295cmRZTi1LZHJwSXUxaW1zbUNPQWZTQldDQ2E4VlFIY0tSbnc?oc=5",
-    "d": "2026-12-08",
+    "t": "앨리스황 中스파이 정황 뚜렷…엔비디아 끝없는 하락 - 연합뉴스TV",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LWHFPYVVlandFeTg2ZENjdE1EMkNfT0E3YlBqWWF2NE5nN01XYUpZdzFwMVhXRjhTNmRoWVFXR0pnRG1rSHRiSWRpQy1FYUVudWJ0X29rWUdVQ2xDVTlZN1lpOTBsWWM?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    },
    {
-    "t": "젠슨 황-엔비디아 법무총괄 청문회서 엇갈린 증언 - 서울신문",
-    "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91V2FEUnFHVmRBcUFEVTROMm1tX29xaHRhSkNVOXdkekZLWlhMeTlXbmlDZC1WQmJ3b0toSGNJN2VRSGFzRFJOWXl3dDBPWXpDWE5fY29JRlYzS29qYnlSOU52Q2dwYloyRVNWQ2pnRWVfdGpnamdJ?oc=5",
-    "d": "2026-12-08",
+    "t": "“불륜 숨기고 회사에 막대한 손해”…엔비디아 주주, 젠슨 황·이사진에 소송 - 매일경제",
+    "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ydlRfWGFCNVJlMnc1OWZ5WFc3aUZGYUZpdjZxdENCcUtCT0pDZ1ROTV9KQzZyR0U0MU50N3UteUJ4T3B4Z29idVNnWXNwZk9YSGc?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    }
   ],
   "amodei": [
    {
-    "t": "앤트로픽 CEO 아모데이, AI 개발 속도 제한 제안…중국 동참 없는 미국 독자 중단 반대 - 제민일보",
-    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiX1NNN2VxQUZySDdfd0VVNEhxQm1XRHhUMWFzQmNVNDdSSXlZWWo2N2pFV01iT2kxTlIxMy1RN0IxM0pvM1c1aDYyR1F1ZEtIRTliZG52OTVVQ2Z6WDJtMzRaZGJZQQ?oc=5",
-    "d": "2026-12-08",
+    "t": "아모데이 앤트로픽 CEO, “강력한 AI 안전 규제 지지 변함없다”…재귀적 자기개선 속도 제한 등 5대 입법 원칙 재확인 - 인공지능신문",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BbVg0ZFIzV0VhOGFPcXpZeS1US2t0X0JVNzVxcXM5YzNKZS1tbzY0NE9vRGF3M2Z4a3VOZXNzZTJ3MWJ4UU9ZTVk1OVREd19VamFxU2dqTFc0enBSUXZjaXloYTNmTVk?oc=5",
+    "d": "2026-12-07",
     "src": "google"
    },
    {
@@ -73,8 +73,8 @@
     "src": "google"
    },
    {
-    "t": "앤스로픽 CEO \"中없이 AI 개발 중단 반대...中도 체제 위협 되면 속도 늦출 것\" - 조선일보",
-    "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckZwSDJMLUNueU5HSHItbTNCWFBDS0NwcE9uR0lDWnJRM0s2WllXTzJMR3NucEgxdFltcXRJdnhsd08wNEVzMGZYQ3FUMXZQZVdYU0RFcElFVWFKQmtwUXVoMHNMdkg4QlFnZGhpZzltREY0ang4OWJlT3ZEeWd5V0ZlWQ?oc=5",
+    "t": "앤트로픽 CEO 아모데이, AI 개발 속도 제한 제안…중국 동참 없는 미국 독자 중단 반대 - 제민일보",
+    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiX1NNN2VxQUZySDdfd0VVNEhxQm1XRHhUMWFzQmNVNDdSSXlZWWo2N2pFV01iT2kxTlIxMy1RN0IxM0pvM1c1aDYyR1F1ZEtIRTliZG52OTVVQ2Z6WDJtMzRaZGJZQQ?oc=5",
     "d": "2026-12-08",
     "src": "google"
    },
@@ -87,8 +87,8 @@
   ],
   "musk": [
    {
-    "t": "테슬라·스페이스X 합병무산…4천조대 '머스크 제국' 제동(종합) - 연합뉴스",
-    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RUkwtakJTTjE3eTNOSjF1WmQ5b2wtN0Y1M1VjVXdoVG5kSVFDVDlzbjhxMkdQQnRGTWlETFJDNXdGX21wN1AwVGlSNkJLdzJNRU14SU9kQUQ0WFnSAWBBVV95cUxPbXdRUUdZYTFxc05hV3A0OWpCOUstTGs1d09fb2YySnBNRlpZMDlBa3FhdTJsZW5mMmh6ZnZEcTZpYUVtY1Z3Y2M0bUxRaVBlWXQ5Mk50VVRfMW1YTmRDQjk?oc=5",
+    "t": "테슬라·스페이스X 합병 사실상 무산…‘머스크 제국’ 제동 - KBS 뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsNHY5b21veHE2anp6Q3p2QVZNU2V1b1N1dHpDVDhYMFlESlN3V0dsUmY3YkdGUE1GaTQxbEhkS3c3UkdRRnNCQS1tRXJSS0RFRy1VbUpDOFp6alE?oc=5",
     "d": "2026-12-07",
     "src": "google"
    },
@@ -99,15 +99,15 @@
     "src": "google"
    },
    {
-    "t": "일론 머스크의 테슬라·스페이스X, 초대형 합병 논의 중단 - BBC",
-    "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VazA2V0tsTzlPZHBkNk9VczZXOUFfeGVSbkZ6OURRVzFNMzcxNlJob1N5Sjd4YW1VbkRoNnBBY2V5Tkl1aF9TX2hlZ0NLWlB3aF9wMUJJbl8tWjZ0ZmfSAWNBVV95cUxNX1o0NmVuU3hnZldERm45WGpHWjNCa0RJc0J4aUhwZFJXOEJxQUY2VERINUlodlJvOUpPVlhZQW1BNXVkaVFkeGJmQm5HU05Jano4bXBmMmhTbFB6Sm9vVFZIS0E?oc=5",
-    "d": "2026-12-08",
+    "t": "테슬라, 스페이스X 합병 무산 후 '사이버캡·옵티머스' 압박 직면 - 더구루",
+    "l": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10YXlycEhDemNnWGFjRWZ5X0Y0QXhGZ3A5NWdQcEp3aUNfZE5tVzhQSXVLMXN3WURzUGxwSEtZVy02TnhJTkZIQ1BMSzFCQWlRd0VoU0JqSGtZZXhSWHc?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    },
    {
-    "t": "테슬라 주가가 너무 올랐다… 4600조원 ‘머스크 제국’ 통합에 제동 - 조선일보",
-    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnRUR0ZieTYyMXFWNVBHLV9mN3NaMEM1cVZxWWxwRTBTaDVDNUdybDlKVGxQZS1EcllWcEwxLWhWQ0U5WDlxc3h3RUNoYjBrYTVjTWlCNUM0VHBaR2dCSVpEYmxDVnpPSVhHdmVMdDk5Q3RubEZpR2ViVkFqMkxaN3c5OVJuaHFF?oc=5",
-    "d": "2026-12-07",
+    "t": "테슬라·스페이스X 합병 무산…‘머스크 제국’ 제동 걸렸다 - 더나은미래",
+    "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OTUhXTlBFWDc3M0NwMVdmRGVsRHcxYTBqZlF1OFZuLUFLTGhjN0JfXzBrbTBoeGJDd3V0Wkczem9wMzk5R2owTHY2cERLVEdGUkE?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    }
   ],
@@ -125,22 +125,22 @@
     "src": "google"
    },
    {
-    "t": "메타, 휴대용 AI 기기 '뮤즈 참' 출시…40만원 - 연합뉴스",
-    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0taDZlX2xaUzBMVWQyVzRja25SU2JUOFgzeDFBLUJxWkhaeVdTWVgyeUNtc2l5SERfMFo2cnppaFFVakFLcjNZdjhJLU9RMWxTUEhBcksxS2lQd0nSAWBBVV95cUxPR3lxUnlnVFFwUjd1VFlwTnB1MXplQjhvcTAtQjUxR29IMkY5aDhZOTlOYXhGRDlBb0RwTGZyUnhJWno1cWJUSGhXel9FcVc4dDVvWGNsRWpvM1dTb1l1Y3Q?oc=5",
-    "d": "2026-12-03",
-    "src": "google"
-   },
-   {
     "t": "메타, AI 전용 휴대기기 ‘뮤즈 참’ 출시...스마트폰 넘어 AI 생태계 확장 - M이코노미뉴스",
     "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRT0l4MjVJSms2ZzlOYWQxZzQ5dkxtMnpIaW5XUHA5Wmx1dERDNVcxdkFpVVdTQ3RfLTY4VkFCbEhPWjNFM2hSSVFoa0RKazBhNy1wWmwwWmtiU3pyLTRSMVBxOGVHV1E?oc=5",
     "d": "2026-12-04",
+    "src": "google"
+   },
+   {
+    "t": "메타, 휴대용 AI 기기 '뮤즈 참' 출시…40만원 - 연합뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0taDZlX2xaUzBMVWQyVzRja25SU2JUOFgzeDFBLUJxWkhaeVdTWVgyeUNtc2l5SERfMFo2cnppaFFVakFLcjNZdjhJLU9RMWxTUEhBcksxS2lQd0nSAWBBVV95cUxPR3lxUnlnVFFwUjd1VFlwTnB1MXplQjhvcTAtQjUxR29IMkY5aDhZOTlOYXhGRDlBb0RwTGZyUnhJWno1cWJUSGhXel9FcVc4dDVvWGNsRWpvM1dTb1l1Y3Q?oc=5",
+    "d": "2026-12-03",
     "src": "google"
    }
   ],
   "lisasu": [
    {
-    "t": "[김대호 인물] AMD 리사수...반도체기술 중국 밀반출? - 글로벌이코노믹",
-    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWFpeVJGU3h2YUNEam1PU19ua251VFJtR0IwZ1VmR2FBUFoyXzlwOW9QWk9uTmpael9FYnAwOUJCcWJjQmNqeGlkamplSEF2VFpKT0wtLUs5eWpIaGhFVk9CT1hHTDdhUGw0V01jYXRhOVgwSFE1WGRINm0wcXZKMXJCSmwzejY2?oc=5",
+    "t": "리사수, '젠슨황 스캔들' 업계 파장에 \"소음 가라앉을 것\" - 연합뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDaGFGNlZ1dVFsRUt4SVRiZGFBOXhwMlFYdklibi1zM1RSZ3FyWUpiMmttRWpUcE9yY0tQa1gyWXU0OFJ0VmJNSGpDR0VLaXRFcmJKTWFQaHZKem_SAWBBVV95cUxQZGRBdjNpbUhVTEhlcEFCcTZEREcwMnFiMU14YjJETXVRaDVIQnBKdUNqdTdjX2hRblNld01hc013VzNQV1lXWks2SElqWm1mMmxFUTMzZS1OWExwUWpLbFY?oc=5",
     "d": "2026-11-20",
     "src": "google"
    },
@@ -151,14 +151,14 @@
     "src": "google"
    },
    {
-    "t": "리사수, '젠슨황 스캔들' 업계 파장에 \"소음 가라앉을 것\" - 연합뉴스",
-    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDaGFGNlZ1dVFsRUt4SVRiZGFBOXhwMlFYdklibi1zM1RSZ3FyWUpiMmttRWpUcE9yY0tQa1gyWXU0OFJ0VmJNSGpDR0VLaXRFcmJKTWFQaHZKem_SAWBBVV95cUxQZGRBdjNpbUhVTEhlcEFCcTZEREcwMnFiMU14YjJETXVRaDVIQnBKdUNqdTdjX2hRblNld01hc013VzNQV1lXWks2SElqWm1mMmxFUTMzZS1OWExwUWpLbFY?oc=5",
+    "t": "젠슨 황 경쟁자 리사 수 “그는 탁월한 리더…소음 가라앉을 것” - 동아일보",
+    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MY0RTMGluSWp2X01WeFVKSGxzOE5nckxZdlp6VGtJSElDZmVpT3BDR2hWc0VoSVIwTk45bVdVdlBPcDMxOTlrX0k3UFhSYnhfRldBMVpKaFBKVDBnYkNEMGdBYXJaN3Z2TGRqaDNocVdVR03SAWZBVV95cUxNcnRMaWF2OFVMVGxQc0dSUFFUbUVKRlZvQTlSaFFnUEhuWFI0RnMtcDVCUUFXZmF2S2J4UzR6YVExd1JWdEpRc0ZZODNrOUVOU1o5OUhOSkg3TjJ6MzRQWF92STV4X0E?oc=5",
     "d": "2026-11-20",
     "src": "google"
    },
    {
-    "t": "젠슨 황 경쟁자 리사 수 “그는 탁월한 리더…소음 가라앉을 것” - 동아일보",
-    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MY0RTMGluSWp2X01WeFVKSGxzOE5nckxZdlp6VGtJSElDZmVpT3BDR2hWc0VoSVIwTk45bVdVdlBPcDMxOTlrX0k3UFhSYnhfRldBMVpKaFBKVDBnYkNEMGdBYXJaN3Z2TGRqaDNocVdVR03SAWZBVV95cUxNcnRMaWF2OFVMVGxQc0dSUFFUbUVKRlZvQTlSaFFnUEhuWFI0RnMtcDVCUUFXZmF2S2J4UzR6YVExd1JWdEpRc0ZZODNrOUVOU1o5OUhOSkg3TjJ6MzRQWF92STV4X0E?oc=5",
+    "t": "[김대호 인물] AMD 리사수...반도체기술 중국 밀반출? - 글로벌이코노믹",
+    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVWFpeVJGU3h2YUNEam1PU19ua251VFJtR0IwZ1VmR2FBUFoyXzlwOW9QWk9uTmpael9FYnAwOUJCcWJjQmNqeGlkamplSEF2VFpKT0wtLUs5eWpIaGhFVk9CT1hHTDdhUGw0V01jYXRhOVgwSFE1WGRINm0wcXZKMXJCSmwzejY2?oc=5",
     "d": "2026-11-20",
     "src": "google"
    }
@@ -183,8 +183,8 @@
     "src": "google"
    },
    {
-    "t": "AMD(AMD.O), 12조원에 월드랩스 인수 완료…'AI 대모' 페이페이 리 최고과학자로 영입 - 알파경제",
-    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kcFNfTUxTeVU0dUt6Z3hBakU2YnBSZWhQaDNvUDJIUGk3alBVb2x0RUZ1dk10blB2ei1EdHphbmFWVmVqVTV2b1ZkOVRhbS0xUktQZHdFcVRoYmF5WEw4YVdmT21WY0ktdlFCTVRn?oc=5",
+    "t": "AMD, '월드랩스' 인수 완료…페이페이 리 앞세워 '피지컬 AI' 공략 - 아이뉴스24",
+    "l": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yQjg3YmV2VjF3OXFlZlpQcU5meHNfN1BrODR2OWMxTGpmUGJQT1BZMFhNUkx5bkU4OTVoTUNSX0VfT29lNVN0LWwyQQ?oc=5",
     "d": "2026-11-17",
     "src": "google"
    }
@@ -229,15 +229,15 @@
     "src": "google"
    },
    {
-    "t": "엔비디아, 수츠케버 SSI에 투자…컴퓨팅 10배 확장인데 금액은 비공개 - 위키트리",
-    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zYWt6UThFYnpIYWgtMV8xNndnZ1ZXZ1hfM0s5OTRTVnpZNE56Y0gzTXNhck9RT0hKV0ROQUFSR0VfTkVFaVdXV2JZWTRfc2RQczliZjJ3?oc=5",
-    "d": "2026-07-27",
-    "src": "google"
-   },
-   {
     "t": "일리아 서츠케버의 Safe Superintelligence, AI 연구 확대 위해 Nvidia와 협력 - Toldrop",
     "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tMk05blk4Q0dSMkRydzhMQ2kwOERRWGFoRlVPdEdOUC1XdzZObFpyOE9Ud3YzMVVMTjNlUlA2dUwyVDB1VEdMWXRNZFBsQlhvWllBa2tFd0JaQ1Q4cmZhSGJDcXc?oc=5",
     "d": "2026-07-28",
+    "src": "google"
+   },
+   {
+    "t": "오픈AI 설립자 출신이 창업한 스타트업 SSI, 첫 투자에서 1조원 확보 - www.cio.com",
+    "l": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPNjlXZFFhY2FHYlRSNUxHUzZWMmJzaUwzSlZ3ZDIwNUJqV2tMaTBhYy1TSFRPLVNPWlRmV3dsR3BsUGRMWEVpblZGNTdtZFJDcmZ2MkhxSFRYV3pxS3BlOFpUTU9aV0NPQjFLWjVaYkUtNDZKR04yQVZQY2RvNzFxSkxhTXFmTkdpcnVMUG96MVk5QzFuS01HUENlREw1WnVyOUJvRk5ESmoxNEdrM01rSHBucy1WZmJHUXNHa3dUY3UyRTVESVFfSUd2VXFTX0x3b0M0LTFyWS1wNWdWSFAzZHdIWFlTR1pkdXFnS2tNdExKS0VLbTR3RGI4U0Z5QXlKOW94RUdoSU5HcnZSTE9EQ19meGNRc0ppNnBCM0NfWndxb0Flcm56WDlzLW5oNzJZbW9VZ3F6aWZiVUs0YXFXdUdweGx0MjBiWWVzT1JOWGV0RURQZXc?oc=5",
+    "d": "2024-09-05",
     "src": "google"
    }
   ],
@@ -287,9 +287,9 @@
     "src": "google"
    },
    {
-    "t": "28세 억만장자, 또 일냈다… 이번엔 초지능 - TheMiilk",
-    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEOVFLbFlXSFJiT2ZyUUN5TzRQMVRPMEhtZGh0U3NFQkc4UFRPeUt3bkVpakdnRENWcFNqTEEzUWxteG1LamxyMkdKX1hWNEp1RzJCMXVB?oc=5",
-    "d": "2025-06-11",
+    "t": "\"메타, 스케일AI에 19조원대 투자 확정\"…알렉산더 왕 영입 - 연합뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sSkZmWjd3US1UNnItR2tSV1JBdzBSS2ZsUG9sWEpHc3hSanRtTTV1ZS10RWxQZHVEbVdycFRhVTgwQjV5Rm1yazQxaUFibFlObXJmeV9MN2RKVFnSAWBBVV95cUxPREVmZnltZThmRXl1cExuckEwb1d6S08xOFRmRWxkakg2Z3J2eWc4MHpVUXNQQ0FHY0d5MHdQa19GUFlhVEU1TjV2SmhaajlHWGRWcDcybVF2c2hLVlNqVjQ?oc=5",
+    "d": "2025-06-13",
     "src": "google"
    }
   ],
@@ -359,29 +359,29 @@
     "src": "google"
    },
    {
-    "t": "팔란티어 CEO 알렉스 카프, 앤트로픽 AI 국유화는 소송 회피 목적 주장 - BeInCrypto",
-    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93SmJrNXRUbU5mWkZEcGFwMWJhOUNVZ092c1pGWE15TXEyWjBTQTMzanhHck0tTUF1Y3Z0aU9CUzJYdTBzc1l5OEFVb1J6YVlpdE5vcURMdTNzaElpX1UtVlRZeERuX2FoNTJwQXpoNXZNenM?oc=5",
-    "d": "2026-09-18",
+    "t": "우크라이나 전 국방장관, 팔란티어 CEO와 손잡고 방산 스타트업 설립 - 더구루",
+    "l": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Cd0RETDFfZUhsWTFycUZsQjh1M0ZhWnRQemdlWHRqd2FzUE5fTTF0dTV5eTFJMmx1QkQycUJScTFVdWhQUF9vVE1Jb1NDOThJbzdCOUV0Ni1GM3NkZlM5RHZySQ?oc=5",
+    "d": "2026-09-05",
     "src": "google"
    },
    {
-    "t": "팔란티어 테크 CEO 알렉산더 카프, 8,600만 달러 상당 주식 매각 - Investing.com 한국어",
-    "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OLTVEUDBxRXUtb2d3VXViZ2RxaVZFbGZzeXVqZk5FSTZLeEpJa0haSmhpM3dLeGJpcjVvSFM5MDB4WVljc3d3YzNROE1IUVFwblVXM3Q1Q09ha2xESWQ2WXFtSVY3cXBnT1cxMUpGeUFRb3Z3bmhMeTNUcw?oc=5",
-    "d": "2026-08-25",
+    "t": "팔란티어 CEO 알렉스 카프, 앤트로픽 AI 국유화는 소송 회피 목적 주장 - BeInCrypto",
+    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93SmJrNXRUbU5mWkZEcGFwMWJhOUNVZ092c1pGWE15TXEyWjBTQTMzanhHck0tTUF1Y3Z0aU9CUzJYdTBzc1l5OEFVb1J6YVlpdE5vcURMdTNzaElpX1UtVlRZeERuX2FoNTJwQXpoNXZNenM?oc=5",
+    "d": "2026-09-18",
     "src": "google"
    }
   ],
   "collison": [
    {
-    "t": "[박상민의 별별창업] 노트북 받아 직접 깔아준 스트라이프 창업기 - 한국금융경제신문",
-    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12SG9XeU4wLTVfdjQyZWRSTWZuMDVrd1Z0SGgzZDIwdGthMHZqOVNrSkFOSlJTb2hlaUFwYm1QVm5kN19xdm1nQkJEaEoyZkNnLXRhZUR2Umc3NWk1QWw2c3J1MEFobjlTNjY1YtIBcEFVX3lxTFBwby12RjVBZzItOW9wQWxXWE83QmYxMnNMc1NKSFVVSW1TUEVCd3dfaGNSSUVDUVdyUDhkRmh6WEVPY1dXYnc5aXNZcExKNncyck53eDZUUi13aE01MFNnWjZmZThjbmw5bnNuT0F2Mkk?oc=5",
-    "d": "2026-11-13",
-    "src": "google"
-   },
-   {
     "t": "스트라이프, 오픈라우터 인수…AI 결제 인프라 확장 - 연합뉴스",
     "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52REJQa3d0bWJFRzBnd0NQcHQzWXVxeGZEVWFWLUM0REE5NDdJUXh5Uy16ZjFWRGlmbFFDTzNaMzNDbm5TZ1FQeFJvUTJ2dGwxekl5aE5DeFZwN2fSAWBBVV95cUxPREFFNXVHQjBDUkhha2w2Tm5CZk4yY1BGRy1PcERuYXh4a0xucWd0RjlBZFM5RFRQMDU4S0xtdjdqMFVyUUlDRmo1bXhOd1ZkTXNGZkxWVmV3T21DdzZHYWY?oc=5",
     "d": "2026-08-20",
+    "src": "google"
+   },
+   {
+    "t": "[박상민의 별별창업] 노트북 받아 직접 깔아준 스트라이프 창업기 - 한국금융경제신문",
+    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12SG9XeU4wLTVfdjQyZWRSTWZuMDVrd1Z0SGgzZDIwdGthMHZqOVNrSkFOSlJTb2hlaUFwYm1QVm5kN19xdm1nQkJEaEoyZkNnLXRhZUR2Umc3NWk1QWw2c3J1MEFobjlTNjY1YtIBcEFVX3lxTFBwby12RjVBZzItOW9wQWxXWE83QmYxMnNMc1NKSFVVSW1TUEVCd3dfaGNSSUVDUVdyUDhkRmh6WEVPY1dXYnc5aXNZcExKNncyck53eDZUUi13aE01MFNnWjZmZThjbmw5bnNuT0F2Mkk?oc=5",
+    "d": "2026-11-13",
     "src": "google"
    },
    {
@@ -399,8 +399,14 @@
   ],
   "kimbeomsu": [
    {
+    "t": "카카오AI 분할 두 차례 연기…김범수 체제 재정비 '속도 조절' - 스트레이트뉴스",
+    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFTzUya1YtVndOUTZ3dGpUaG91RV9mcTFoNTROR0JxdTI5X3dZM2FWaXBtVGp2UlpEMk42SXNhRnlIMzFqcmpMUmFEYi1wbURYRFpsLXo0RTV2amQwS01FeWNRbVE5YmZ4aFJxbTYwcl9QRU3SAXdBVV95cUxQUS1WX1l3OHFycXJRdi13dmNXclNJOVZDR3BQalUtY3lPSGY3TGsxTU9PaG5oX1h5Wk5kcEQ3YjhQLW9QbFJtcUtGeDRCZHRTTTlRZmloTTJhci1fdFpVNTVWa0ZUVzBJdldCUkVrMVlLWElwc2VaYw?oc=5",
+    "d": "2026-12-09",
+    "src": "google"
+   },
+   {
     "t": "‘김범수의 남자들’이 남긴 숙제… 정신아 체제는 무엇을 바꿨나 [카카오 2026 ①] - IT조선",
-    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmMVd1SDVMaktLWjA5czhOMm0xaWJHQUhad1lBT1dtVU9jR050ZXBjSUtiNTFhMzVyWXAxVXpTamxQclhXdmNIMG1ETHFobm9EXzdkQnloOHAzdTBmVXJlUy1YUlZFa0pUUkJLekd2MXnSAXRBVV95cUxNSWNJMUxwTThTVmozREpGa2hqd0oySnZrR1NockNEZ2VfcmhYQmhOTTVnYlJnS2xzNkxiWGtlOGJaT0U4Q3FPU09OSWhId3ptcmFHY1JkWEhhd3BMdElDUWlPUGxtUlVfOWpaTVEzNjRpVlFKUA?oc=5",
+    "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JY0kxTHBNOFNWajNESkZraGp3SjJKdmtHU2hyQ0RnZV9yaFhCaE5NNWdiUmdLbHM2TGJYa2U4YlpPRThDcU9TT05JaEh3em1yYUdjUmRYSGF3cEx0SUNRaU9QbG1SVV85alpNUTM2NGlWUUpQ0gF0QVVfeXFMTUljSTFMcE04U1ZqM0RKRmtoandKMkp2a0dTaHJDRGdlX3JoWEJoTk01Z2JSZ0tsczZMYlhrZThiWk9FOENxT1NPTkloSHd6bXJhR2NSZFhIYXdwTHRJQ1FpT1BsbVJVXzlqWk1RMzY0aVZRSlA?oc=5",
     "d": "2026-12-08",
     "src": "google"
    },
@@ -411,29 +417,23 @@
     "src": "google"
    },
    {
-    "t": "소송에 제재에 몇년씩 허송세월…\"이겨도 진 게임\" 기업들 한숨 - 한국경제",
-    "l": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LTmVOWWRwTEJEcDh2azRMVEZpWFgweVhGVGlZOXNRNHRhX3V3R2Zac055RVBocHIxVWxfVk1XN24tdDJTZ2pWam4zemFTUk9JVndJdnZLaGRpUQ?oc=5",
-    "d": "2026-12-07",
-    "src": "google"
-   },
-   {
-    "t": "[판결] ‘시세조종 혐의’ 김범수 카카오 창업자, 항소심도 무죄 - 법률신문",
-    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03SDV2TEZKSVF4SVNiZTJPNGFHcklrTU94Um02dHNTXzRrbUdHQzRFVWNTd2x6RnJLeHBGeV9VRkwyRkQxc3hhVkpJWmVFOHRUQjFqcDd4M2g2T1JoeWw4ZS15NFdrU29yUVVUV3h30gFyQVVfeXFMUFZlbUhPeGM2QkFoR1BlbjhWZVZWOHJoSDhPUHRGTjdUQUJfazE1ZlBNMUZNczZSTkplVVRVWFRaTFM2bExjanlpYTlETnFrRkxwbjZldmFUM21HaTBkYlVzcFNxa2Y4eUxBV2RlSDZPVWRn?oc=5",
-    "d": "2026-11-20",
+    "t": "카카오 김범수 ’SM 시세조종’ 무죄 확정…공소청, 상고 포기 - 연합뉴스TV",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OWEtUWFlCY05Sa2ZlY3RMUHdwVEN2VDhQX01kZmdBcE12bEZKRXV5U1VKOGx0Yjdjdll4TUhCV3RrSW5JN1Z6ZDFyOVZNQzB1VGVubHZVeHFGLWEtVHdfOExRUTJtM3c?oc=5",
+    "d": "2026-11-27",
     "src": "google"
    }
   ],
   "leehaejin": [
    {
-    "t": "이해진·최수연, 브룩필드 간다…네이버 AI 조단위 투자 임박 - 연합뉴스",
-    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fdTNhV29uaWNxUVdhSGFTS0JMNlgydjZabGpXSXVsNUZZN21sZUxJTDFicHN2Y2diWlVOTGxKemszSlhrV2JvcHpHZmxGdjAtSHFGTmRkX0NLSW_SAWBBVV95cUxPcWg3MFhRM0NpSUVGaGxvcXlVODlsUjdmbU1OLTg2YTBtZVY5Slg3SFVNYkFaWTlSNkhvUldSVWtHanZYY2FGNWxDbHVLdnJ3cXEyVktkVFZaQmM2bkpzYWo?oc=5",
-    "d": "2026-07-20",
+    "t": "[단독] 네이버, 이해진 의장 주재 전략 워크숍… \"창업자가 뛰지 않으면 안 될 만큼 업계 급변\" - 조선일보",
+    "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNXzYxRnpxaHotR2NTYjNhUFd5ZU4tWnhac0N5VkFObjBqU3NneXdkX3lzY3J2N0hmaWFzUmJjbE9jZ3hWbTA2RDBNcWtzOTZfbUN3ekEtTDVwb1JsYmlYYm1aVm55NTFHblJpdWxFbXl3QnAxZHE5alRTXzUwSVpmT3o3UQ?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    },
    {
-    "t": "젠슨황·이해진 14조 동맹 전말…구글 잡은 ‘이대리’에 꽂혔다 - 중앙일보",
-    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53eXpoN251bHptQ2hzSDJWaHpxOWU2RUlxdngtN3JqY2ZlWmc4Q245eU53ZnFaWkE3aWZwTkhZNG9OdEp5NVUzNE92TXhxbzRVYnljX1l3?oc=5",
-    "d": "2026-08-11",
+    "t": "美 소송에 백기 든 이해진·김준구…웹툰엔터, ‘지배구조 개선’ 조건으로 4년 족쇄 - www.numbers.co.kr",
+    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rWnNtNkRGdDRQYUs1MEd6clZMbGVtZExWSjBEVW4ydURnWnAyeFk0dzliUkpTbGtvWEFoU1ItcHpZYTI4MmNHOTViVm95czZQUHRxUDRIT0kweHMtTVdNa1FpYndQTnUzbzI0?oc=5",
+    "d": "2026-12-08",
     "src": "google"
    },
    {
@@ -443,13 +443,19 @@
     "src": "google"
    },
    {
-    "t": "네이버 이해진, 캐나다·미국行…‘AI 팩토리’ 투자 유치 나서나 - 중소기업신문",
-    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45SFhxbkVOcTBLazRnS2o4YlRtY0xxYVhCU1dMcFdGODEtWFQzOWdQSDExT2wwZGRIZ2NWMFd2bUZsbHNUcEladEYyM1NKdEk3NWlXaUtQRG1PRTEzLW5ELUs2Y043MHZMcE1HUS13?oc=5",
-    "d": "2026-07-21",
+    "t": "네이버 이해진·미래에셋 박현주, '가상자산 빅픽처' 급제동 걸렸다 - 인사이트코리아",
+    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByT2kxa1dMNG9UVHVLRW5pS2p2eF9DcmRvSWZHMnZ3SWsyWnFqR1Mxc2UyWEZqem02dlYya2F3N2w1cV9OMDRILWxKX2VvbGgtZ05yZjRmdUl2bW0xNzFzdUdhSlpRUUJOaEpFQXE5bk1ha2vSAXdBVV95cUxPWE00QkhJN0tuWkpuR2tKaWdKbkhSZlN5aUtTa1l0aHpuc3hhc3BEY3ZxUGh2cFNhOEtEYVhITGs4VjFNc19RcExVeDMxRFhrdkQ0M3NiUmJVX2dPYjFrNnRHRlZsend6cGhWZEZVMWljMXJQZ3Yyaw?oc=5",
+    "d": "2026-11-26",
     "src": "google"
    }
   ],
   "kimbomseok": [
+   {
+    "t": "[리더십] 고객 일상 바꾼 김범석 쿠팡Inc 의장, 글로벌 시장 정조준 By FinancialPost - Investing.com 한국어",
+    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFdzhMMEdIaUtwbzltSGJlaW11ZmRYQ0hnNjV4REpxNlRsSTEwWldPMlFTQ3V0MVpwMk5JRjVMSm1ENHp5bVluT3cwUjdEWjBHdEM5Y05Eb080NEpGdXU4NVg0ZWtXUzJUZjZ3SktpZ2c?oc=5",
+    "d": "2026-12-08",
+    "src": "google"
+   },
    {
     "t": "학벌·연줄, 그걸 어디다 쓰죠? 쿠팡에만 있는 ‘잡레벨’ 실체 - 중앙일보",
     "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtVkZEVm1ZTzdhQ285ejZ1dFBldGFkbWFTY00tYUhMUHp0STNFM01CaXZ2bkR0eGpOWVNGT2lmWFk1emU2UTJEbjliUlhSNlJUUWlLVkpn?oc=5",
@@ -457,21 +463,15 @@
     "src": "google"
    },
    {
-    "t": "죽었다 깨어나도 ‘쿠팡 불매운동’이 성공 못 하는 이유 [조수연의 그래픽저널] - 뉴스웰",
-    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iTHdvRjNxWWl2aFN1eDh6a0RTOUZfdG1CMG4ya0VjMnNFLTUxRTV5YndTbnhWdmhBVnEwLXZkV0NPa1hfMkRWdFVGNE1YcHQydXFNLXY1NDI5Q0RhdUtxZEdGSnhXR2YtT3k1UA?oc=5",
-    "d": "2026-12-07",
+    "t": "쿠팡, 납품대금 정산주기 60일→35일로…소상공인 해외 진출 지원 - 지디넷코리아",
+    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LWm85NkIyejB0TFFNZmxBVDRGQmVzeTZkX09Hc3NUZFhxOG1PY1I0RVRvQ1BVdURBeGRBRHJzSXRjNGJkNTBCM3RLTmM1LWpZV045WnZn?oc=5",
+    "d": "2026-12-08",
     "src": "google"
    },
    {
     "t": "쿠팡 개인정보 유출 1년…김범석 약속 지켰나? - KBS 뉴스",
     "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VOGlkMXJzdExLdThQUDJZLUh6TEkxUW5qYXkydl8wNUlzRDlpLW16cm5DNlFiOUlfck9ncTB0SDAzVzd0SE9nNFFjc1JIZ3N4Zi1yRjVxNFI2UDQ?oc=5",
     "d": "2026-11-28",
-    "src": "google"
-   },
-   {
-    "t": "공정위, 쿠팡·김범석 '총수 지정 자료 허위 제출' 혐의 고발 의견 송부 - MBC 뉴스",
-    "l": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BNmN1YmlMRW9tRDZ5eE5GSWR0NEVmdVg3Y20xRFdYOUh4Skl0Y0FkSE5mTGpPTnVKeGY5WDhXbFB6OUQtbmpJYkRwTkU5OWVKQ1ZiM2tvLVFmUGxiOEZQLUJTQ01hU0xrbG1GcDZSXzZSeHRP0gF0QVVfeXFMTl9EbUI0dmZMcDNld3JNTGpyVGxiUENrLUN4dlFmZTQ0WFd4U1dwbTM3aXpJUXFianRPZllyVkw4MURmczk1NkJPN0x4Um1iWm9OdHNad2F3R21NR1RLQlpoZ1lpUl9CWl80TUpmZjRPTFdJM3A?oc=5",
-    "d": "2026-11-17",
     "src": "google"
    }
   ],
@@ -489,19 +489,31 @@
     "src": "google"
    },
    {
-    "t": "토스, 전국 10곳서 푸드트럭 운영 - 한스경제",
-    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzQThSaDJXS2hNS1VtVTJxQnlPbWZGT2gzLWk0bDc0ZkhoX1JndjV5MTBTX2M4c2hpVUF4SGp5eHA0djFQRS1uUHFENHRKeGhyd3dfWlVkSTYyLUJXcUgwZUdEUUhhSmxkTUZvUg?oc=5",
-    "d": "2026-12-08",
+    "t": "비바리퍼블리카 해외거점 빠르게 확장, 이승건 '세계인의 토스' 향해 글로벌 공략 속도 - 비즈니스포스트",
+    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95QWt5NkxZdXNpb1lDX09Ec3ZjNHE0dDdrWWtuODU3UG1QOF85c3Nxc0lJWlIxaFA1YWo0bzRaOHlyWGdPNFVjc21CTlZ1NER5S0hJRkloWXNraWRfQWpRTVJJQkFNVnQ2LWtpRVctNkZqN1k?oc=5",
+    "d": "2026-11-28",
     "src": "google"
    },
    {
-    "t": "토스, 푸드트럭 ‘안정식당 전국점’ 운영…전국 10곳서 ‘안정감 한 끼’ 나눔 - 오늘경제",
-    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzYjR1NFNpOU5MZ1FvaHlFNmRHVDlmOExHSV92WGs1a2NFa1FKbkJ2M0l4aE9UcWxxTnBCZlVjZkxhcGFNMHN0ZGJ3bFFwRE4wOV8tT1BhckxtYkl2Zmx6NEU1NEtQTXBJb0d4VlUxcUp6R0k?oc=5",
-    "d": "2026-12-08",
+    "t": "[단독] '성과급 삭감' 우려에 토스 '부글부글'...이승건 대표 설화 논란도 - MTN 머니투데이방송",
+    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwNVBiY193c0RJQUJac3FLc0V2REVKUG1Sb2NycGRhQkRTZ1AzTmZRN08yWjhEUHRvR1I0Zl9kOU11a3pSdnI3LVlDb2EwaUd6a1VtYzI1bGlyUXg3T3JtQVhDdVA?oc=5",
+    "d": "2026-08-13",
     "src": "google"
    }
   ],
   "bang": [
+   {
+    "t": "모두가 방시혁의 사람들 [최훈민의 심연] - 매일신문",
+    "l": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NMjk2M1RJc2FxbGVPOEhZNlZpczVCRmpHRjlZdU9LMHZrVkZocng2R2daNEx0QVhXMVpkZmxxNUJDNkFUQXkzWUxXa2xNamhmN280Q2VLNmYyRE5lQ1Q0eGFR?oc=5",
+    "d": "2026-12-08",
+    "src": "google"
+   },
+   {
+    "t": "공소청, 하이브 전 CFO 조사…사기적 부정거래 혐의 - 연합뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRaEp1djNoWWlldmZsVE5JeEtfSlNjWlg2Q19hRkhQOXYxMlZOTDhIMmtUUkwwZ0RmVWlkVUkxcVY2cTJ1bTF6aS12aW9Lak9NQXZPN2djN2doZ0cxQi1Ub9IBYEFVX3lxTFBRaEp1djNoWWlldmZsVE5JeEtfSlNjWlg2Q19hRkhQOXYxMlZOTDhIMmtUUkwwZ0RmVWlkVUkxcVY2cTJ1bTF6aS12aW9Lak9NQXZPN2djN2doZ0cxQi1Ubw?oc=5",
+    "d": "2026-12-07",
+    "src": "google"
+   },
    {
     "t": "방시혁 하이브 의장, '상장 사기적 부정거래' 의혹…검찰 권모 전 CFO 피의자 소환 - CEO저널",
     "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CNDZxNURld0IxclVqMHVyVzlSWE1RV3VNcFFqOEtocHJDVGR4T0RIMjR2YlpvbjIyejM0dU9nbHBUbFZyMkFFdlRKRXdreXFlRWQyaFdXNDRVaUpCUEhocVN2OTdwVlhMUHEw0gFrQVVfeXFMT0I0NnE1RGV3QjFyVWowdXJXOVJYTVFXdU1wUWo4S2hwckNUZHhPREgyNHZiWm9uMjJ6MzR1T2dscFRsVnIyQUV2VEpFd2t5cWVFZDJoV1c0NFVpSkJQSGhxU3Y5N3BWWExQcTA?oc=5",
@@ -509,47 +521,35 @@
     "src": "google"
    },
    {
-    "t": "공소청, 하이브 前 CFO 소환…방시혁 의장도 이달 포토라인에 서나(1부) - https://www.the-today.com/",
-    "l": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Mdzk0dkZzM3M5VHFNblVnU1R4cTlNMzVSTnM3SnVRZDA5QTZwRl82cFdDenZ1RHc1LXN2eFlNenNtMWFFdGV4Q1V1VVNZRGlDQk9TSEdTRVk1ZzZldFRpMFlhQWJDQTRWaG5v?oc=5",
-    "d": "2026-12-08",
-    "src": "google"
-   },
-   {
-    "t": "방시혁 '사기적 부정거래' 의혹에…공소청, 하이브 전 CFO 소환 조사 - SPOTV NEWS",
-    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SOW5VZnY0akEta3NPS1Fqd0V0cnFBT2FBQ19uMkV3V0lxZHM3T2tzN0hzSUg0TV9nYlpSTzdjUTJCRmFnT19za0ZNX0U4MVYxZnU2Yk80MlMxeWEybUFXcmxUcHl4Z1g3NmM2bUR4V0c?oc=5",
-    "d": "2026-12-08",
-    "src": "google"
-   },
-   {
-    "t": "공소청, 하이브 전 CFO 조사…사기적 부정거래 혐의 - 연합뉴스",
-    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01bkJKNVF6SHQyQ2hlRk81Q0NEbnNEbWhHQnNZc056YmRiaE1wYXBZdThDS2dDWWIzc1BMVVNYVzdoOU1haVJRby1RdXlEMlljTExPV0RnTmk2WVnSAWBBVV95cUxQUWhKdXYzaFlpZXZmbFROSXhLX0pTY1pYNkNfYUZIUDl2MTJWTkw4SDJrVFJMMGdEZlVpZFVJMXFWNnEydW0xemktdmlvS2pPTUF2TzdnYzdnaGdHMUItVG8?oc=5",
+    "t": "[속보]“방시혁은 언제?” 공소청 하이브 핵심 경영진 조사 - 한경매거진",
+    "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HTWpMMkR1UHlnUTNJSldITTZxZ1JCZGctdkh3UXgwU2x3NkdqLWVaVXBMOWI0c3BZNDFQMm01WWY1Z0l4NnVXZzc4b1ktQmxtVTZzN0FERXNDQXc5RU9zcVgyYVN6VTVSeS1ZSw?oc=5",
     "d": "2026-12-07",
     "src": "google"
    }
   ],
   "kimsunghoon": [
    {
-    "t": "업스테이지, AI 정보 최신성 검증하는 한국어 벤치마크 2종 공개 - 지디넷코리아",
-    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xV2xKNlBpbWZRbUNEcHRDMDJRQVlDeVpGN1phUkc5aDhqSjM0WXVldzExVXJfSmtlOHNXNHJJSzdwd0d4UEhuT01PSUZJVTdvSmFCN1BR?oc=5",
-    "d": "2026-12-03",
+    "t": "업스테이지, 中 최신 AI 따라잡았다…김성훈 대표 \"AI 2강도 가능\" - 지디넷코리아",
+    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15UE1LLVFTTkJQazdSYnRISFI0VnNmQUJ4MmZpOEJCTXdGd3pDTnBhYVZhLW1SYWJOT1FXZWVSeWp6V1A2Yy1hZWs3ck9OVEdZcFgyOFdR?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    },
    {
-    "t": "업스테이지, 한국어 AI 답변 최신성 평가 도구 2종 공개 - 매일경제 마켓",
-    "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoaGdnQ0wyNEdZMlc0V2t1b1hIOFlWNXFJcXZyR2FyTlhUMWlZOUhEa2J0YVdibDhyVFRXNFJFVmtxYUtEZC1EVHJBeXprNUUyZ0E?oc=5",
-    "d": "2026-12-03",
+    "t": "김성훈 업스테이지 대표 \"AI 주권, 직접 설계하고 통제할 수 있어야\" - 뉴스핌",
+    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDQ3RNdC1RRy1ETW5mNUhNU3dNYWVpYlpiSklwMmtRVkpENE45d0pIMWFPaFVTQ2kyTWZkNGItcGNlS2d0YjY1YmNxT2F1dXNycFo3V2pqRXBwbzBp?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    },
    {
-    "t": "‘까치네’ 개발자에서 ‘국대 AI’ 업스테이지 수장…“모두의 AI” 김성훈의 도전 [창업주의 비밀노트] - 서울신문",
-    "l": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTEEwdE5HallybWFWbmxmeTZYZ0tXQkhMMk5GY1RjMVAzN3d6NkpaTUJOVG5Dam9FeVNFWTg5UHNteFAySFFuYzFXaUs5aV91V3pUZzRsOEZoa21PajJINXUwWjA1SGNVRTFQdVhrdlctYWxYM0stT0RxQ0JGNkFUZzhwV2I3dE9SOWpN?oc=5",
-    "d": "2026-06-30",
+    "t": "GPU 한 장으로 중국 최신 AI 모델과 대등한 성능…업스테이지, ‘솔라 미니 4.5’ 글로벌 최상위권 진입 - 인공지능신문",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2bmpBcnQzMGFJbllxaGhrTlVHMHB2ZXhGNXljS1pKUkh1WGh5N0hvS3NHekQzZFpXcmRDQlN2MWJwZG9XcGM1Q2tVTFF3R0NITzhGNUJZZ0d6Tno0LUl5OXlPeHRScDQ?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    },
    {
-    "t": "업스테이지, AI 한국어 정보 최신성 평가하는 벤치마크 2종 개발 - 전자신문",
-    "l": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4td3NEV29wVkJPbDctYV9jOEtid2hwT0pKdUdUbmROMUFBdnJONl9pR1U1YjJHQWVNdURoLUsxY2VwWUxmZzJyZkRxZmZrZw?oc=5",
-    "d": "2026-12-03",
+    "t": "업스테이지, ‘솔라 미니 4.5’ 공개…中 큐원 최신 모델급 성능 - IT조선",
+    "l": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kNkdfeDhjb0NaQzNMT2Z6WGV5NV9zelNyNncxemFJc0NjcDk3OVBROVFOSFBpY2VfTjFLZDVkNl8xdFgzZ1h1REJfOEZ0b29OSE1kSWhsUlZLMGgxd1FxS0tXOUduempXMmoxa3B0dGXSAXRBVV95cUxNbjR3eDZrZTZBQmxSYXU2dG9qSDg3QjdvU1QyVVlLNS1SMzJjV1k0VW13NzNlQ1dNTXZvVkdNWnJZWGtXLTcwek9EUWNqV3dpRHVMLV82WGxYajRLXzBLckRKYnVvb2NFSEJFWDJqVmZ5ZTZUUA?oc=5",
+    "d": "2026-12-09",
     "src": "google"
    }
   ],
@@ -593,23 +593,23 @@
     "src": "google"
    },
    {
-    "t": "'GPU는 질문 분석·NPU는 답변 생성'…SKT·엔비디아·리벨리온 맞손 - 뉴스통",
-    "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWVk2N21pc0lLYVYtSU5WVVVyLVV5bUtKclhKS2tPbmZfZzVrU193RV9lMDE0NVBZcy11RzgyWUxJZWd2WHRJQlp5N21Yb0tKa244VndCRGx2VkxjVkNWU1ZpYk1VY3NHcncxQzBKOGxhRXRxdEp3N0xyQ3Z1c1BTbGVZbDRUWG5sVGwzbzE0WThhVFRpR29qZDlRNExpaU9iRGtLR0kzbTRQRnQxQzBRUkp6Mk1NMzA?oc=5",
-    "d": "2026-12-04",
-    "src": "google"
-   },
-   {
     "t": "젠슨 황, 박성현 리벨리온 대표 만나…기술 협력 등 논의 - 딜사이트",
     "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRZUd5WC1XUE05Nks2MXloSUNka0NEeURUMWJXeWNOclFWOXF6OFJwY1E0UmZTWHBfTDdadFlNdk1rUmlEekF1R3NfYUNIM00?oc=5",
     "d": "2026-08-24",
+    "src": "google"
+   },
+   {
+    "t": "발표하는 박성현 리벨리온 대표 - 뉴스핌",
+    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13YU9KTUE1dGJiQ1dxcGJLMm1UcHlwX3JVZzVBa2NnUnBtdGpRY21VNERFT0t3aHZHSkV6cTlRSTJUQkZLTWdoc0Z2UFVXN3JRT1Vvb1lzUGlmNE9t?oc=5",
+    "d": "2026-11-09",
     "src": "google"
    }
   ],
   "leeseyoung": [
    {
-    "t": "[포토] 개회사 하는 이세영 뤼튼테크놀로지스 대표 - 천지일보",
-    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4Sklja2pSZnRfUzB1NWZjNHQzZm9sTnM1WEpLMThJRDJybmJDdnRjTkE3UWhlN3lDNWVOWjd1UWZLNk81WUJZNkVXc2MzekJrb29PcTNJYWJ3VU43dGIzLXBXSkhld09rWXc?oc=5",
-    "d": "2026-11-19",
+    "t": "[미래경제포럼] 뤼튼 이세영 \"한일, 대규모 투자로 AI 스타트업 육성해야\" - 매일경제 마켓",
+    "l": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QV2FyY2Q1bkJZX3p0ZHBNREJSWm5NNndhaDBjcDZYd3IxN1dWWDZ6SGxBUlU2UEw0RThnZVI3b3NmOWZiNUZ4ZVJNeGlxUmdWMHc?oc=5",
+    "d": "2026-12-07",
     "src": "google"
    },
    {
@@ -619,14 +619,14 @@
     "src": "google"
    },
    {
-    "t": "이세영 뤼튼 대표 “콘텐츠 국경 넘어 확장…AI 창작 생태계 넓힐 것” - 테크월드",
-    "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GWWllNVBkMHZzTEpVdWFPXzd0Q2Y1TXdjVV8wTmN5MlN5akdDVmtTTjB3c0xKTUlTMGFaUnlZakhpUjNISmJZbTR3QXFKRVpMcGlFRHpzallhXzhIZHQxZWtBcFpLcm5E?oc=5",
+    "t": "[포토] 개회사 하는 이세영 뤼튼테크놀로지스 대표 - 천지일보",
+    "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4Sklja2pSZnRfUzB1NWZjNHQzZm9sTnM1WEpLMThJRDJybmJDdnRjTkE3UWhlN3lDNWVOWjd1UWZLNk81WUJZNkVXc2MzekJrb29PcTNJYWJ3VU43dGIzLXBXSkhld09rWXc?oc=5",
     "d": "2026-11-19",
     "src": "google"
    },
    {
-    "t": "뤼튼, 지스타 첫 비(非)게임사 메인스폰서…이세영 대표 “국경·형식 넘는 AI 엔터테인먼트 주도할 것” - 헤럴드경제",
-    "l": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YRmNBenhOSl82djVPcmNsYVljWW9vWEU4dDNrSFhWN2R1c0xUWTBpUUNVUnVnT1A3N3k5ZFRHdnl3SjBVSGN4WGtYR2tlMF9wclo2STN3?oc=5",
+    "t": "이세영 뤼튼 대표 “콘텐츠 국경 넘어 확장…AI 창작 생태계 넓힐 것” - 테크월드",
+    "l": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GWWllNVBkMHZzTEpVdWFPXzd0Q2Y1TXdjVV8wTmN5MlN5akdDVmtTTjB3c0xKTUlTMGFaUnlZakhpUjNISmJZbTR3QXFKRVpMcGlFRHpzallhXzhIZHQxZWtBcFpLcm5E?oc=5",
     "d": "2026-11-19",
     "src": "google"
    }
@@ -645,14 +645,14 @@
     "src": "google"
    },
    {
-    "t": "장병규 크래프톤 의장 “익숙한 길 벗어나야 새로운 기회 열린다” - Chosunbiz",
-    "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX1NZcW84aDhWWVJ5ZzFSX056YjdtLVR0eE15cHowWGJqSzZoSEZFR0pBVVBkQm9EV0lza1dfNXhQbVplblBXRUFyencyVmFST0M2aEllYk4zNExuR3ZlWXBDUEFRcDlxdW9hVllBTlc3aGtfNWtNVWxNUzZLaVQtcFBR0gGWAUFVX3lxTE5qZUhEaElKTExuX19ubDBvQVBCV2FYVGtCN1BWTnNXaUNxLU5qaDJfYVMyaGRPZ2VhUGEtVVlsQ3pSRW1Ba2U1RW1EWkR6emtVMGVUdGZkaVBmVkhJUFA2TVpYWmhYVl9OcXJVc0VzNkNsOWRJRWdfaEs1MUNHWldLWGg2RHNXRVRmXzZKOU05UE1pdXduUQ?oc=5",
+    "t": "장병규 크래프톤 의장 \"가능성은 편안한 곳 벗어날 때 시작\" - 연합뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tUFFrSjFaejFhTGVaWVRzakFmZ2FhS0pBbzFpc1pVNldZd0VZWlhIUU1JT2hpX1VDOTZuTGpaUVdTNEgxQ19hbzU5QWtpbWtseUluUm9ZQVgyeHPSAWBBVV95cUxPenJfTW5WLTJUc1ZSV1RRbnhtTjNTeU5XQm5rVUtBdl9DcGVvcEJOblN0cW41MFVtWkw4dHd6T0xpalZkR2NYNzJhZzNPaHpLS25fVDFKYld3b1YwVV9MT0Q?oc=5",
     "d": "2026-10-29",
     "src": "google"
    },
    {
-    "t": "장병규 크래프톤 의장 \"가능성은 편안한 곳 벗어날 때 시작\" - 연합뉴스",
-    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tUFFrSjFaejFhTGVaWVRzakFmZ2FhS0pBbzFpc1pVNldZd0VZWlhIUU1JT2hpX1VDOTZuTGpaUVdTNEgxQ19hbzU5QWtpbWtseUluUm9ZQVgyeHPSAWBBVV95cUxPenJfTW5WLTJUc1ZSV1RRbnhtTjNTeU5XQm5rVUtBdl9DcGVvcEJOblN0cW41MFVtWkw4dHd6T0xpalZkR2NYNzJhZzNPaHpLS25fVDFKYld3b1YwVV9MT0Q?oc=5",
+    "t": "장병규 크래프톤 의장 “익숙한 길 벗어나야 새로운 기회 열린다” - Chosunbiz",
+    "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX1NZcW84aDhWWVJ5ZzFSX056YjdtLVR0eE15cHowWGJqSzZoSEZFR0pBVVBkQm9EV0lza1dfNXhQbVplblBXRUFyencyVmFST0M2aEllYk4zNExuR3ZlWXBDUEFRcDlxdW9hVllBTlc3aGtfNWtNVWxNUzZLaVQtcFBR0gGWAUFVX3lxTE5qZUhEaElKTExuX19ubDBvQVBCV2FYVGtCN1BWTnNXaUNxLU5qaDJfYVMyaGRPZ2VhUGEtVVlsQ3pSRW1Ba2U1RW1EWkR6emtVMGVUdGZkaVBmVkhJUFA2TVpYWmhYVl9OcXJVc0VzNkNsOWRJRWdfaEs1MUNHWldLWGg2RHNXRVRmXzZKOU05UE1pdXduUQ?oc=5",
     "d": "2026-10-29",
     "src": "google"
    }
@@ -671,15 +671,15 @@
     "src": "google"
    },
    {
-    "t": "[중국 특징주] '엔비디아 의존' 량원펑 발언 새자 딥시크 자금 조달 중단 - 뉴스핌",
-    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYQURfY0RmMEFrRUVmRi1GOEE2aFpiMFRoeS1abUEwdmYtLXhkdExqYTBNeGMxczkySEl4c1BRbi10Vk0zSjk4R3V0UWZIYV85dExRc2Y4WEs1QlFi?oc=5",
-    "d": "2026-07-27",
+    "t": "\"딥시크, 투자금 11조원 조달…량원펑 지배권 유지\" - 연합뉴스",
+    "l": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yWERzcDEza01WSkxVRG5mWG5nUU56bUJ5QWlzX1VQZkx5SUdUZWxxR2F6Ym95dXViUDl2anlPa0hYdHpoNWhvUl9sYmJXZ294OExXYW5aWjRfd03SAWBBVV95cUxPUlZVcFFyQllmT3ZsLXZKejBiNmNfeVZsTUdndnIwU1R3enN5YkJzM0F5cmtob0VGSVU0aWE2RFFVNFdPS01VR0VlUXMtUkxDMlZiQmxGbHMyX2xjZGtVR1E?oc=5",
+    "d": "2026-06-16",
     "src": "google"
    },
    {
-    "t": "KPI도 없고 야근도 없다... 딥시크 량원펑, AI 비즈니스 혁신의 비밀 - TheMiilk",
-    "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wWHZWV0ExSU1sU3lWVkdYSlBWM3lvdFQwNjNEblEyeGhlY1YtNFg0NEIwMnZUbFJqVUtJc0lQN2hZaHQ0Y19jQlhRaFMxekUy?oc=5",
-    "d": "2026-08-05",
+    "t": "\"미국과 격차는 오직 컴퓨팅파워뿐\" 창업자 발언 유출에…딥시크, 2차 투자 중단 - AI포스트",
+    "l": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PRk1OekRUd3ZaQ095YzVFbTdRRjZBWjViSGRKbUZteWlZMlBkUktiOWlRVk04bHA2eG9XcmlublFfSXR3Z3VfWjJBZXdLVUNDZDYzaVhQczhIakRiUFlpNlc3WnhkR3huSFQ0Zk5n0gFyQVVfeXFMTnQ0M2pldGpmdFRPUzVjVUZLT3AxRUJNWGQ0R29rSkIzMzlUTmdFRzIyeXQ4UW80TVZEN1BSME1Sano5M2NwckEyTmpHLWZDQUlhUVFDdnJzNUZvX1lhcTFKOHlOUHFFanhhOGctbzFCRjlB?oc=5",
+    "d": "2026-07-26",
     "src": "google"
    }
   ],
@@ -717,15 +717,15 @@
     "src": "google"
    },
    {
-    "t": "틱톡 창업자 장이밍 재산 134조…中 최고 부자 등극 - 동아일보",
-    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MbUxBUm82MzlsYzJ2TVR0YmdDdG1oRXRWOW1DLXhkVV9hQXRZUFJ3d2p2MjF6MXFCV2JWb1VTZDRXcTcxYWR1OTA5amwxbUZLbmlQU3dmVFdkejFxSk40elRaSVBtSlVtUnlxVjU5WlkyWm_SAWZBVV95cUxQeDREeElBQVp6cmlkM1ppMExQb2FZeWhXQ3FkajJqVjU3bUdXdVdCaUtFV2ZqcmxNZ1lBTUx6YWxkblgtcVpyQjVXeDZ4N2wtY1NkbnJEaGo5SmxEaFRVZFBaZ2pjNFE?oc=5",
-    "d": "2026-10-28",
-    "src": "google"
-   },
-   {
     "t": "바이트댄스, '월드 모델' 출시 임박...장이밍 창업자 직접 진두지휘 - AI타임스",
     "l": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rUXlXNDZJNXZ4aGRhQmtvSl9WdkZJWTBoN2pINENaQTlTelBweVdXNk9lVV9mS1A3dWpDcHdjM0ZHbkdCZkR2X2hXV0JWek9vZWp2MVJHQ3I1cUpzZTFySkloZFFCb2FBcFE?oc=5",
     "d": "2026-09-08",
+    "src": "google"
+   },
+   {
+    "t": "틱톡 창업자 장이밍 재산 134조…中 최고 부자 등극 - 동아일보",
+    "l": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MbUxBUm82MzlsYzJ2TVR0YmdDdG1oRXRWOW1DLXhkVV9hQXRZUFJ3d2p2MjF6MXFCV2JWb1VTZDRXcTcxYWR1OTA5amwxbUZLbmlQU3dmVFdkejFxSk40elRaSVBtSlVtUnlxVjU5WlkyWm_SAWZBVV95cUxQeDREeElBQVp6cmlkM1ppMExQb2FZeWhXQ3FkajJqVjU3bUdXdVdCaUtFV2ZqcmxNZ1lBTUx6YWxkblgtcVpyQjVXeDZ4N2wtY1NkbnJEaGo5SmxEaFRVZFBaZ2pjNFE?oc=5",
+    "d": "2026-10-28",
     "src": "google"
    },
    {
@@ -743,14 +743,14 @@
     "src": "google"
    },
    {
-    "t": "“제로섬 벗어나 협력해야”…BYD 왕촨푸 회장, APEC서 亞 협력 강조 - 서울경제TV",
-    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxQVpQOFhQeUhZRElxZ3hsOWpwTFpKeEYxSWFXc0J6cUhIbFlab1RHNXVmWEpxdnMwcWdnalYzMUVXMjdJSWJFWTZtazJ2MG5ZTm1TR1gzMElqbEFray1sTmhZNnA?oc=5",
+    "t": "BYD 왕촨푸 회장 \"친환경 전환 위해 아태 지역 협력 강화해야\" - 뉴스핌",
+    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jdmZRZFB5ZFpRTVlfcjJRXzlqRVRZb084X19POUp1NXppd2xIdVFOR2ZIS29GNV8yMHpYcDl0Wm5tT2ZqRk94YUZsbE9lTnpMOF95YUZLbXJwOGJJ?oc=5",
     "d": "2026-11-20",
     "src": "google"
    },
    {
-    "t": "BYD 왕촨푸 회장 \"친환경 전환 위해 아태 지역 협력 강화해야\" - 뉴스핌",
-    "l": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jdmZRZFB5ZFpRTVlfcjJRXzlqRVRZb084X19POUp1NXppd2xIdVFOR2ZIS29GNV8yMHpYcDl0Wm5tT2ZqRk94YUZsbE9lTnpMOF95YUZLbXJwOGJJ?oc=5",
+    "t": "“제로섬 벗어나 협력해야”…BYD 왕촨푸 회장, APEC서 亞 협력 강조 - 서울경제TV",
+    "l": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxQVpQOFhQeUhZRElxZ3hsOWpwTFpKeEYxSWFXc0J6cUhIbFlab1RHNXVmWEpxdnMwcWdnalYzMUVXMjdJSWJFWTZtazJ2MG5ZTm1TR1gzMElqbEFray1sTmhZNnA?oc=5",
     "d": "2026-11-20",
     "src": "google"
    },
@@ -853,25 +853,19 @@
     "src": "google"
    },
    {
-    "t": "손정의 회장, 일본서 태어났지만... 대구 조상 묘소 참배 - 조선일보",
-    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXVOQ0wzeFNOa3JZOEhUZHpRcV9mU01pdGE2ZlRvMnRJUUNRTmRkdF9udGZMZERPbDhwSE9aREVmWmw5RkVJdXVnendFeHNSTWZuUlF1RlBBLWJwZ0ZBRXhISHY0VTE4TlB2bURQV3VQLVl0aHM5QmVoOUpobjJjTE1wNzdhMUtwdlFzN0Q1SEk?oc=5",
-    "d": "2026-11-26",
-    "src": "google"
-   },
-   {
     "t": "소프트뱅크 손정의, 한때 SK하이닉스 인수 방안 검토 - MTN 머니투데이방송",
     "l": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mNWxxQnAxR09XMEZIbVZSWURzQWw0UVVsVjltSFhrMXltV0hIMUl5TUo1QU0zVVlKdFJaeGxmNmktYS1ZNlo3YnBNQnhoYnFHRjJuaGdmWmxkYjlfZG5n?oc=5",
     "d": "2026-11-21",
     "src": "google"
+   },
+   {
+    "t": "손정의 회장, 일본서 태어났지만... 대구 조상 묘소 참배 - 조선일보",
+    "l": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSXVOQ0wzeFNOa3JZOEhUZHpRcV9mU01pdGE2ZlRvMnRJUUNRTmRkdF9udGZMZERPbDhwSE9aREVmWmw5RkVJdXVnendFeHNSTWZuUlF1RlBBLWJwZ0ZBRXhISHY0VTE4TlB2bURQV3VQLVl0aHM5QmVoOUpobjJjTE1wNzdhMUtwdlFzN0Q1SEk?oc=5",
+    "d": "2026-11-25",
+    "src": "google"
    }
   ],
   "davidha": [
-   {
-    "t": "구글, 日 AI 유니콘 ‘사카나 AI’에 전격 투자… 제미나이 확산 위한 전략적 파트너십 - 글로벌이코노믹",
-    "l": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3lqMTJ1NUoxRlpLWUU4dnJ5SHRmSndkblpxbGM2R3dzVDc1dkZfVHpRc2JrQzF3M18wUGRmQW1XTk82M1l5WVZhWldrWFNxSlhjV21nQXJGaE5MOEZBZG9SbU5ZU3R2VWxBdncxZXdJM3RYamhMUHI4Z0I0ZG1VUEtQMkZnTFBN?oc=5",
-    "d": "2026-01-25",
-    "src": "google"
-   },
    {
     "t": "일본 소버린 AI ‘사카나’, 1억3500만 달러 투자유치로 유니콘 등극 - 와우테일",
     "l": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mQlBjSFZsYXBScXoyXzhqZlNXOXVnM1I1ZjNQa2t4Sjg4SmVFR09FN0lEc0g2cDV6SmdLZ3pwUy1mOExPSHByc3MtbGYwdkU?oc=5",
@@ -882,6 +876,12 @@
     "t": "[분석-글로벌성공기업] [사카나AI] 단일 초거대 모델 대신 ‘집단 지능’…AI 승부수 - 비즈니스리포트",
     "l": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wVjJBWVo5cGk1MGR4d3JmRGJaYnI1OTVkWkhTVl9aZEJ3anZ0bldrR2tyUk80TU5yTXRTYWNoWS1yaWFOUXFhMGs3dFh0ZXpfcFYtWGVQS194bWM0eDVRRTJhV0pWN3hsSVNjTmljSQ?oc=5",
     "d": "2026-03-01",
+    "src": "google"
+   },
+   {
+    "t": "일본 토종 생성형 AI '사카나 AI', 2027년 상장 추진…기업가치 5.8조 원 이상 전망 - 뉴스비전e",
+    "l": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tb3ZoUG1sWFRQVjFiNUQ0OWtjS1dLNHd5cDMyZTNYVjJ6M0VzTk5jM21BRlRubnlCbzZKa3ZiZXlYZ2FwSTlTVk00MEw4Z1luZEdyLVZ4cFcwNjJyVE5sNU5WTl9rQk0?oc=5",
+    "d": "2026-11-12",
     "src": "google"
    },
    {
@@ -1071,9 +1071,9 @@
   ],
   "beck": [
    {
-    "t": "로켓랩, 뉴트론 발사 전부터 16건 예약 확보…수주잔고 35억7000만 달러 - 제민일보",
-    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HODBncEZMX3BZTE5ONjlXVUNTQm5XZmxVbURHeXRtYXZmSkRZbllWSnIwTGxSeXpmX1JkTXh2NFN5V3pycENnRVh6QXJGa3Q5TzFkMmJ1WUtVd3ZhcjdOQk1sbnBfZw?oc=5",
-    "d": "2026-12-02",
+    "t": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook - TIKR.com",
+    "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWmxtcFJFWHdYUmtLQXJxQWpuSy1mbHNTVVFwT3loa1lha1BaMEV6SU9CZ3RrbjMtSUM1dU5WNkxiLXItRXpIb1VUcGRmdWMySk9RTWpISGdNd01oMHJwSm91Y0o4NzNiY05za1JEYVVOalBNVG1nV2NmTFI4RDZ3bkg2YXdpNW9VUGJYbFR0NURQQzJ4bVV2Yll3ZkdFbFFhbVB0bEswOVE4a3NkVUZ6TWVaTkpPMGRpMUQ5Z0FQdHh0Q2lueDg0VHdvZw?oc=5",
+    "d": "2026-12-08",
     "src": "google"
    },
    {
@@ -1083,15 +1083,15 @@
     "src": "google"
    },
    {
-    "t": "로켓 랩 CEO 피터 벡, 회사 주식 2억 8,640만 달러 매각 - Investing.com 한국어",
-    "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rbUZKOEpHQnAtMHdtZnpjM1YzUm13aTNUZkZkSk54Vm1hdjR4bWhUV243cUZHdGswQzF5c0hNYjdLa0NtRnpkR25mOVhGVzNGc0hVdzlyaklwcmZJdFhwMnZZZzJQYkUxU0JQVUI2R19lWmhhOENuNXBUMA?oc=5",
-    "d": "2026-07-09",
+    "t": "로켓랩, 뉴트론 발사 전부터 16건 예약 확보…수주잔고 35억7000만 달러 - 제민일보",
+    "l": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HODBncEZMX3BZTE5ONjlXVUNTQm5XZmxVbURHeXRtYXZmSkRZbllWSnIwTGxSeXpmX1JkTXh2NFN5V3pycENnRVh6QXJGa3Q5TzFkMmJ1WUtVd3ZhcjdOQk1sbnBfZw?oc=5",
+    "d": "2026-12-02",
     "src": "google"
    },
    {
-    "t": "[우주먼지의 별 헤는 밤] 괴짜 덕후가 세운 우주선 회사 ‘로켓랩’ - 비즈한국",
-    "l": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9LUWozV1lZVVdTSmdDV1BDSGEwZjUtbnJya1ljdTJWR1dFYkNNckVMYVpWTDJRQTY5MnlvWGthaGRoR2RYUFNsNGxCQm1WejJOMmxNTQ?oc=5",
-    "d": "2026-06-01",
+    "t": "로켓 랩 CEO 피터 벡, 회사 주식 2억 8,640만 달러 매각 - Investing.com 한국어",
+    "l": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rbUZKOEpHQnAtMHdtZnpjM1YzUm13aTNUZkZkSk54Vm1hdjR4bWhUV243cUZHdGswQzF5c0hNYjdLa0NtRnpkR25mOVhGVzNGc0hVdzlyaklwcmZJdFhwMnZZZzJQYkUxU0JQVUI2R19lWmhhOENuNXBUMA?oc=5",
+    "d": "2026-07-09",
     "src": "google"
    }
   ],
@@ -1109,15 +1109,15 @@
     "src": "google"
    },
    {
-    "t": "“아이디어 내면 AI가 알아서 디자인”… 어도비 대항마 캔바, ‘AI 2.0’ 출시 - Chosunbiz",
-    "l": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTEwTkxZNUJrQXNSRElYNVM1NG5GVkp3N3Nwdnl3Ymdta05aQmZVcUFpMk1CR3VhZktCNDdHYzhHcUZDMUpVTVpyam5OSDlfRzBvZU1MVG1LVzMzZVlLOXhmZmpoYTNlWTVrdWI2UktfU2xkQWdjeTVSWVZQSHlDUTRR0gGWAUFVX3lxTFB2ZG9SeUxxV3pFZFl3QWRmdTI2Z0lmSWJaVEtMVHdETm9YUVJkbk1rQl80VkJjeHdMY3cyeWJKaUd4d0FiMUVGZ19Pamx1YlAyaHFYbEU2UVh3cG9ZNlJ3SlhCOElLS0NCUVZDRzhDSTA1RlNxMFhaSnBvOEktZ0FtRE83RXg1c0FhWmxEc19YdWZoV0E4dw?oc=5",
-    "d": "2026-04-17",
+    "t": "대학 중퇴하고 알바 자금으로 창업…43조 가치 기업 키운 멜라니 퍼킨스 - Chosunbiz",
+    "l": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ2oyZngtdzE2TnpMYVZqeUZXZkM2bmlsTDgyaEZ6aGlRMHRNd0JNQVZHU2JYb1pnb0V3M2JNV3RnZW4yTWtXRG9LTjJOMzBXTzZ5X2VWOHJfLUdMNEoxYlhBc2hEVy1SODRHbHZ2VjJhV2p4WEhzbWFEdlZwVXFuWDFLeXdiTm5Oek54bUZSTXVLRDTSAacBQVVfeXFMTnBuUTBaSFpaLUVPQ0dpV2o3U0ttdWlfS1pHSmpacE5RcjZFTUdfX3FNNW1kYUV2WkJxSTRiTU9NekstVEUzSW4wWm1mR1ZmMDhTWFhoOVJDQU1EaUx3UXViVXl3dEtlakhTeWZRTTlyOFJrMnRDV3FuRHJXd01VMFhLd3ZpbVJ6RnJlbTAta0xSNmcyZ0Z5WGJHQjdkNldUSFY1bXYtbVE?oc=5",
+    "d": "2021-12-17",
     "src": "google"
    },
    {
-    "t": "대학 중퇴하고 알바 자금으로 창업…43조 가치 기업 키운 퍼킨스 - economychosun.com",
-    "l": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IcVRtbV9fUGJ1V3VGOF92R1Ixb2loY3FjLXpWeHVReXljQVNDYzMzNkdnYTlzUVJidE12TFhFaEZXWWwzSUVGSnZDLWtvUjVPM3lOTmlGNV9JSUljYzR4SGpfdkp2YmNCLXFXUjh0OXcyd184NzRaeGR3SC1kd2c?oc=5",
-    "d": "2021-12-05",
+    "t": "캔바는 어떻게 AI 시대에 더 번영하는 회사가 됐나? - The Miilk",
+    "l": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE96dmFtX1BiVGNPYjkyV29vUlhfOV9wV3NHLXZrR1lIX2hUclNpVWJyYTB2eng3R0RGd3pKRGxCUTBaSGJOTDBPczNzekVxYWx3?oc=5",
+    "d": "2024-11-13",
     "src": "google"
    }
   ],
